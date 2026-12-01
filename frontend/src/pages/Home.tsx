@@ -83,6 +83,38 @@ export function Home() {
         padding: 40px 20px;
         margin: 0;
       }
+      .toolbar {
+        max-width: 650px;
+        margin: 0 auto 18px auto;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+        font-family: sans-serif;
+      }
+      .btn-print {
+        background: #f59e0b;
+        color: #0f172a;
+        border: none;
+        padding: 10px 18px;
+        border-radius: 10px;
+        font-weight: 800;
+        font-size: 13px;
+        cursor: pointer;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+      }
+      .btn-pack {
+        background: rgba(255, 255, 255, 0.1);
+        color: #fde68a;
+        border: 1px solid rgba(251, 191, 36, 0.5);
+        padding: 10px 16px;
+        border-radius: 10px;
+        font-weight: 700;
+        font-size: 12px;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+      }
       .card {
         max-width: 650px;
         margin: 0 auto;
@@ -168,9 +200,33 @@ export function Home() {
         border-radius: 12px;
         border: 1px solid rgba(212, 175, 55, 0.4);
       }
+      @media print {
+        body {
+          background: #ffffff !important;
+          padding: 0 !important;
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
+        .no-print {
+          display: none !important;
+        }
+        .card {
+          box-shadow: none !important;
+          max-width: 100% !important;
+        }
+      }
     </style>
   </head>
   <body>
+    <div class="toolbar no-print">
+      <button type="button" class="btn-print" onclick="window.print()">
+        🖨️ Imprimer / Enregistrer en PDF
+      </button>
+      <a href="https://www.permisduperenoel.fr" class="btn-pack">
+        ✨ Débloquer Permis + Passeport + Diplôme (1,99 €)
+      </a>
+    </div>
+
     <div class="card">
       <div class="header">
         <img src="${safeOrigin}/Logo.png" alt="Permis du Père Noël" class="logo-img" onerror="this.style.display='none'"/>
