@@ -69,12 +69,12 @@ export default function ArticleContent() {
       <p className="text-lg text-slate-300 mb-6 leading-relaxed">
         Chaque mois de décembre, la presse locale regorge d&apos;une actu
         insolite aussi sérieuse dans la forme que magique sur le fond : des{" "}
-        <strong>arrêtés municipaux concernant le survol du Père Noël</strong>{" "}
-       [cite: 3]. Entre les maires qui accordent une dérogation spéciale pour
-        la nuit du 24 décembre et ceux qui menacent d&apos;interdire le survol
-        de la commune faute de papiers en règle, l&apos;administration
-        française se met à l&apos;heure du Pôle Nord — et rappelle à quel point
-        le <strong>Permis du Père Noël</strong> est un document indispensable !
+        <strong>arrêtés municipaux concernant le survol du Père Noël</strong> .
+        Entre les maires qui accordent une dérogation spéciale pour la nuit du
+        24 décembre et ceux qui menacent d&apos;interdire le survol de la
+        commune faute de papiers en règle, l&apos;administration française se
+        met à l&apos;heure du Pôle Nord — et rappelle à quel point le{" "}
+        <strong>Permis du Père Noël</strong> est un document indispensable !
       </p>
 
       {/* ENCART ACCÈS RAPIDE VERS LE PERMIS */}
@@ -144,46 +144,50 @@ export default function ArticleContent() {
         traîneau
       </h2>
       <p className="text-slate-300 mb-4 leading-relaxed">
-        À l&apos;approche du réveillon, plusieurs communes de France (en
-        Isère, en Savoie, en Bretagne ou encore dans le Sud-Ouest) ont pris
+        À l&apos;approche du réveillon, plusieurs communes de France (en Isère,
+        en Savoie, en Bretagne ou encore dans le Sud-Ouest) ont pris
         l&apos;habitude de publier sur les panneaux d&apos;affichage de la
         mairie et sur leurs réseaux sociaux un{" "}
-        <strong>arrêté municipal officiel</strong> dédié au trafic aérien de
-        la nuit du 24 au 25 décembre[cite: 3].
+        <strong>arrêté municipal officiel</strong> dédié au trafic aérien de la
+        nuit du 24 au 25 décembre.
       </p>
       <p className="text-slate-300 mb-4 leading-relaxed">
-        Rédigés avec tous les codes juridiques habituels (<em>« Vu le Code
-        général des collectivités territoriales... »</em>, <em>« Considérant
-        l&apos;impatience des enfants sages de la commune... »</em>), ces textes
-        humoristiques encadrent le passage du traîneau : vitesse limitée
-        au-dessus des clochers, interdiction aux lutins de klaxonner après
-        minuit, ou encore exemption de contrôle antipollution pour les neuf
-        rennes[cite: 3].
+        Rédigés avec tous les codes juridiques habituels (
+        <em>« Vu le Code général des collectivités territoriales... »</em>,{" "}
+        <em>
+          « Considérant l&apos;impatience des enfants sages de la commune... »
+        </em>
+        ), ces textes humoristiques encadrent le passage du traîneau : vitesse
+        limitée au-dessus des clochers, interdiction aux lutins de klaxonner
+        après minuit, ou encore exemption de contrôle antipollution pour les
+        neuf rennes.
       </p>
 
       <h2
         id="interdiction-sans-permis"
         className="text-2xl font-bold text-slate-100 mt-10 mb-4"
       >
-        2. Interdiction de survol sans permis en règle : gare à la fourrière
-        du Pôle Nord !
+        2. Interdiction de survol sans permis en règle : gare à la fourrière du
+        Pôle Nord !
       </h2>
       <p className="text-slate-300 mb-4 leading-relaxed">
         Parmi les clauses les plus drôles de ces arrêtés municipaux revient
-        régulièrement la question du <strong>permis de conduire</strong>{" "}
-       [cite: 3]. Certains maires préviennent ainsi avec malice que tout
-        survol de la commune ou stationnement sur les toits est strictement{" "}
-        <strong>interdit à tout équipage ne disposant pas d&apos;un permis de
-        conduite de traîneau valide</strong> (mention spéciale attelage de
-        rennes et atterrissage sur cheminée).
+        régulièrement la question du <strong>permis de conduire</strong>.
+        Certains maires préviennent ainsi avec malice que tout survol de la
+        commune ou stationnement sur les toits est strictement{" "}
+        <strong>
+          interdit à tout équipage ne disposant pas d&apos;un permis de conduite
+          de traîneau valide
+        </strong>{" "}
+        (mention spéciale attelage de rennes et atterrissage sur cheminée).
       </p>
       <p className="text-slate-300 mb-4 leading-relaxed">
         D&apos;autres édiles prennent le contrepied en accordant une{" "}
         <strong>dispense officielle de permis de conduire aux rennes</strong>{" "}
         pour une seule nuit, à condition que les enfants aient bien préparé un
-        verre de lait et quelques carottes au pied du sapin[cite: 3]. Une
-        façon géniale d&apos;ancrer la magie de Noël dans le réel grâce au
-        vocabulaire officiel des adultes !
+        verre de lait et quelques carottes au pied du sapin. Une façon
+        géniale d&apos;ancrer la magie de Noël dans le réel grâce au vocabulaire
+        officiel des adultes !
       </p>
 
       {/* ENCART FICTIF STYLE ARRÊTÉ MUNICIPAL */}
@@ -210,9 +214,11 @@ export default function ArticleContent() {
         Si ces arrêtés municipaux font autant sourire les parents et
         émerveillent les enfants, c&apos;est parce qu&apos;ils reposent sur un
         ressort infaillible :{" "}
-        <strong>donner un caractère officiel et administratif à la magie</strong>.
-        Pour un enfant, voir un tampon, une photo d&apos;identité, un numéro de
-        dossier et une autorisation de pilotage transforme une belle histoire
+        <strong>
+          donner un caractère officiel et administratif à la magie
+        </strong>
+        . Pour un enfant, voir un tampon, une photo d&apos;identité, un numéro
+        de dossier et une autorisation de pilotage transforme une belle histoire
         en preuve tangible.
       </p>
       <p className="text-slate-300 mb-4 leading-relaxed">
@@ -271,8 +277,8 @@ export default function ArticleContent() {
           bien l&apos;autorisation de survoler votre commune !
         </li>
         <li>
-          <strong>La licence de copilote nominative :</strong> personnalisez
-          le permis avec le <strong>prénom et la photo de votre enfant</strong>{" "}
+          <strong>La licence de copilote nominative :</strong> personnalisez le
+          permis avec le <strong>prénom et la photo de votre enfant</strong>{" "}
           pour le nommer officiellement pilote adjoint autorisé à guider
           Rudolph.
         </li>
@@ -298,8 +304,8 @@ export default function ArticleContent() {
           <p className="text-slate-300 text-sm leading-relaxed mt-1">
             Oui ! Chaque année en décembre, de nombreux maires en France
             publient de vrais arrêtés municipaux sur le ton de l&apos;humour
-            pour autoriser le survol des toits, dispenser les rennes de
-            contrôle technique ou exiger un permis de traîneau conforme[cite: 3].
+            pour autoriser le survol des toits, dispenser les rennes de contrôle
+            technique ou exiger un permis de traîneau conforme.
           </p>
         </div>
 
